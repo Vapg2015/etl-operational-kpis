@@ -1,0 +1,12 @@
+# Generated database (rebuild with: python src/etl.py)
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.streamlit/secrets.toml

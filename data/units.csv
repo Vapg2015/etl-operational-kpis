@@ -1,0 +1,8 @@
+unit_id,unit_name,city,region,opened_at,status
+1,Unit Alpha,Belo Horizonte,Metropolitan,2016-01-15,ACTIVE
+2,Unit Bravo,Contagem,Metropolitan,2019-04-15,active
+3,Unit Charlie,Betim,Metropolitan,2017-12-15,active
+4,Unit Delta,Nova Lima,Metropolitan,2016-10-15,Active
+5,Unit Echo,Sabara,Metropolitan,2015-01-15,active
+6,Unit Foxtrot,Santa Luzia,Metropolitan,2018-04-15,ACTIVE
+1,Unit Alpha,Belo Horizonte,Metropolitan,2016-01-15,ACTIVE
