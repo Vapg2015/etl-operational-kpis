@@ -9,6 +9,8 @@ data-quality rules, analytical SQL and a Streamlit dashboard.
 > `src/generate_data.py` with a fixed seed. No real company data,
 > schemas or metrics are used.
 
+![Streamlit dashboard with KPI cards, request volume trend, SLA compliance by unit and requests by category](docs/dashboard.png)
+
 ## Problem
 
 Operational teams usually export requests and costs from legacy systems
